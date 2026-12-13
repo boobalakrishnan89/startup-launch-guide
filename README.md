@@ -214,6 +214,8 @@ graph LR
 | **SHA (Shareholders Agreement)** | Rights, obligations, exit terms |
 | **Cap Table** | Who owns what % of the company |
 
+Before sending a deck, check the investor’s preferred channel. For a link, test access in a private window. For an upload, check the file type and size limit. The free [Creditable Pitch Directory](https://creditable.vc/where-to-send-a-pitch-deck) links to each firm’s instructions.
+
 ### 5.5 — Top Accelerators & Programs
 
 | Program | Duration | Investment | Notable For |
